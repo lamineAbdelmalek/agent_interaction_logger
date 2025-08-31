@@ -1,7 +1,7 @@
 {
   "dependencies": ["."],
   "graphs": {
-    "agent": "./agentic_migration/agent.py:graph"
+    "agent": "./agent_interaction_logger/agent.py:graph"
   },
   "env": ".env"
 }

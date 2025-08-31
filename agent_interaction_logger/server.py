@@ -3,9 +3,10 @@ from typing import Annotated, List
 
 from fastapi import FastAPI, Query
 
-from agentic_migration.agent import graph
-from agentic_migration.interaction_management import SqlInteractionManager
-from agentic_migration.models import Interaction, InteractionRequest
+from agent_interaction_logger.agent import graph
+from agent_interaction_logger.interaction_management import \
+    SqlInteractionManager
+from agent_interaction_logger.models import Interaction, InteractionRequest
 
 app = FastAPI()
 

@@ -1,6 +1,10 @@
-# agentic_migration
+# agent_interaction_logger
 
-## Quick-start
+## Overview
+
+The goal of this repo is to showcase a FastAPI application that allows the user to interact with a langraph agent and store the interactions in a postgres DB
+
+## Quick Start
 
 1. Make sure the `.env` file is created based on the provided `.example.env` sample file and updated with the right variables. 
 2. Run the following command :

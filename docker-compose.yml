@@ -1,5 +1,5 @@
 services:
-  agentic_migration:
+  agent_interaction_logger:
     build: .
     ports:
       - "2025:2025"

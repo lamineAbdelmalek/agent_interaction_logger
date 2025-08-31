@@ -1,5 +1,5 @@
 [project]
-name = "agentic_migration"
+name = "agent_interaction_logger"
 version = "0.1.0"
 description = ""
 authors = []
@@ -33,5 +33,5 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.mypy]
-files = ["agentic_migration", "tests"]
+files = ["agent_interaction_logger", "tests"]
 ignore_missing_imports = true

@@ -1,4 +1,4 @@
-from agentic_migration.my_template_module import my_template_function
+from agent_interaction_logger.my_template_module import my_template_function
 
 
 def test_my_template_function():

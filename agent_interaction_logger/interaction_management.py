@@ -1,13 +1,13 @@
 from datetime import datetime
 from typing import List, Optional
 
-from agentic_migration.models import (
+from agent_interaction_logger.models import (
     Interaction,
     InteractionManager,
     SqlRequestExecutor,
     TransactionalQuery,
 )
-from agentic_migration.utils.postgres_utils import PostgresDataSource
+from agent_interaction_logger.utils.postgres_utils import PostgresDataSource
 
 
 class SqlInteractionManager(InteractionManager):

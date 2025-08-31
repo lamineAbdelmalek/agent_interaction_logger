@@ -7,13 +7,12 @@ from pandas import DataFrame
 from sqlalchemy import create_engine
 from sqlalchemy.sql import text
 
-from agentic_migration.constants import (
-    ENV_VAR_POSTGRES_DATABASE_URL,
-    ENV_VAR_POSTGRES_DB,
-    ENV_VAR_POSTGRES_PASSWORD,
-    ENV_VAR_POSTGRES_USER,
-)
-from agentic_migration.models import SqlRequestExecutor, TransactionalQuery
+from agent_interaction_logger.constants import (ENV_VAR_POSTGRES_DATABASE_URL,
+                                                ENV_VAR_POSTGRES_DB,
+                                                ENV_VAR_POSTGRES_PASSWORD,
+                                                ENV_VAR_POSTGRES_USER)
+from agent_interaction_logger.models import (SqlRequestExecutor,
+                                             TransactionalQuery)
 
 
 class PostgresDataSource(SqlRequestExecutor):

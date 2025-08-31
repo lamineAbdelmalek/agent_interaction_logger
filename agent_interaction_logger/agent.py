@@ -5,8 +5,9 @@ from langchain_core.messages import BaseMessage, HumanMessage, SystemMessage
 from langchain_openai import ChatOpenAI
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.state import CompiledStateGraph
-from agentic_migration.constants import ENV_VAR_OPENAI_API_KEY
 from typing_extensions import TypedDict
+
+from agent_interaction_logger.constants import ENV_VAR_OPENAI_API_KEY
 
 NODE_ANSWER_USER_QUERY: str = "answer_user_query"
 
