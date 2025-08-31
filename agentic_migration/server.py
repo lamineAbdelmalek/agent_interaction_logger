@@ -1,10 +1,11 @@
 from datetime import datetime
+from typing import Annotated, List
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Query
 
 from agentic_migration.agent import graph
 from agentic_migration.interaction_management import SqlInteractionManager
-from agentic_migration.models import Interaction
+from agentic_migration.models import Interaction, InteractionRequest
 
 app = FastAPI()
 
@@ -20,3 +21,11 @@ def answer_user_query(user_query: str):
     )
     manager.add_interaction(interaction=interaction)
     return response
+
+
+@app.get("/interaction", response_model=List[Interaction])
+def get_interation(input_request: Annotated[InteractionRequest, Query()]):
+    manager = SqlInteractionManager()
+    return manager.get_interactions(
+        start_time=input_request.start_date, end_time=input_request.end_date
+    )

@@ -62,11 +62,5 @@ class SqlInteractionManager(InteractionManager):
             params_dict["end_date"] = end_time
 
         df = self.executor.run_select_query(query=base_query, params=params_dict)
-        df = df.rename(
-            columns={
-                "INTERACTION_DATE": "interaction_date",
-                "USER_PROMPT": "prompt",
-                "AGENT_RESPONSE": "agent_response",
-            }
-        ).to_dict("records")
+        df = df.rename(columns={"user_prompt": "prompt"}).to_dict("records")
         return [Interaction.model_validate(record) for record in df]

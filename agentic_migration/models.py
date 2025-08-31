@@ -3,7 +3,7 @@ from datetime import datetime
 from typing import Any, Dict, List, Optional
 
 from pandas import DataFrame
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class TransactionalQuery(BaseModel):
@@ -15,6 +15,16 @@ class Interaction(BaseModel):
     prompt: str
     agent_response: str
     interaction_date: datetime
+
+
+class InteractionRequest(BaseModel):
+    model_config = {"extra": "forbid"}
+    start_date: Optional[datetime] = Field(
+        default=None, description="start date in ISO format"
+    )
+    end_date: Optional[datetime] = Field(
+        default=None, description="end date in ISO format"
+    )
 
 
 class InteractionManager(ABC):
